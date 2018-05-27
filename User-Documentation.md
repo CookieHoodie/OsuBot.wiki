@@ -19,13 +19,15 @@
 
 
 # Known issues
-* This works well with fast computer. If you have a slow computer (like I do) you might encounter misses and 100s. 
-The bot is likely to behave abnormally (or even crash) for those (super) weird unranked and loved maps, and even weird ranked map like this one https://osu.ppy.sh/beatmapsets/1785#osu/21010 .
+* This works well with fast computer. If you have a slow computer (like I do) you might encounter misses and 100s. The performance also depends on your graphics card – it can only work decently on my friend's Mac with Windows 
+
+* The bot is likely to behave abnormally (or even crash) for those (super) weird unranked and loved maps, and even weird ranked map like this one https://osu.ppy.sh/beatmapsets/1785#osu/21010 .
 
 * There might be problems if your system is not in English or the path to your osu!.exe contains non-English characters. I got really annoyed when dealing with that so I just assume that's not the case. This also doesn't work if you choose Unicode instead of English in your osu setting.
 
 * Sometimes, the cursor position does not sync with the osu! client screen for some reasons. If that happens, try to restart the program (and also osu! client if the problem persists).
-If signature scanning take too long to finish (say more than 30s), you might need to restart your osu! client and try again.
+
+* If signature scanning during initialization takes too long to finish (say more than 30s), you might need to restart your osu! client and try again.
 
 * In osu!, use **Stable** release instead of **Cutting Edge or Beta** releases as they are known to cause unknown behaviour. 
 
