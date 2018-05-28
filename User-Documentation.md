@@ -56,7 +56,7 @@
 
 * For auto and relax, you can change CLICK_OFFSET_DEVIATION to make the play more realistic - it alters unstable rate.
 
-# User must-know settings in Config.txt (all values except LEFT & RIGHT keys are in milliseconds)
+# User must-know settings in Config.txt (all values except the first three are in milliseconds)
 * OSUROOTPATH - The fullpath to your osu!.exe folder (This is not shown in the console and only set during the first launch)
 
 * LEFT_KEY - The 'left click' setting in your game, which is the key you use on keyboard to hit the circles
