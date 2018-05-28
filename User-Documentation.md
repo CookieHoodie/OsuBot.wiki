@@ -44,6 +44,7 @@
 
 * If you see error "invalid unordered_map<K, T> key" occuring, it indicates the beatmap being played is either unranked (or loved) or super weird map. Playing new beatmaps which are downloaded after the osu! game client is launched WILL also cause this error. In this case, restart the osu! game client.
 
+* If the cursor won't move at all, make sure raw input is disabled.
 
 
 # Tricks
