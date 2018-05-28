@@ -53,6 +53,7 @@
 
 * For autopilot and relax, experiment with different values of CLICK_OFFSET and SLIDER_DURATION_OFFSET to suit your preference.
 
+* For auto and relax, you can change CLICK_OFFSET_DEVIATION to make the play more realistic - it alters unstable rate.
 
 # User must-know settings in Config.txt
 * OSUROOTPATH - The fullpath to your osu!.exe folder (This is not shown in the console and only set during the first launch)
