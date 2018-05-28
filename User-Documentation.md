@@ -15,6 +15,8 @@
 
 8) If you wanna change the settings, press shift + c while the screen is showing "Waiting for beatmap" or while the map is playing.
 
+9) If you download a newer version, delete both old exe and config.txt just to be safe.
+
 #### Extra: If you really decide to use this to cheat, change the exe to another name to reduce the chance of getting detected.
 
 
@@ -60,6 +62,8 @@
 * RIGHT_KEY - I don't think I need to explain this anymore
 
 * CLICK_OFFSET - Determine when the bot should hit the circles, which can be -ve or +ve (default is 0)
+
+* CLICK_OFFSET_DEVIATION - Generate random number in range of the value specified to change the CLICK_OFFSET so that it looks more realistic. Only applicable to Auto and Relax (Default is 0).
 
 * SLIDER_DURATION_OFFSET - Determine the duration moving along a slider. Usually this is only changed to deal with faulty timing. Can be -ve or +ve (default is 0).
 
